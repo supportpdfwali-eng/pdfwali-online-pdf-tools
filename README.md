@@ -99,4 +99,4 @@ Unlike traditional cloud PDF sites that upload sensitive files to remote servers
 ---
 
 🌐 **Website:** [https://pdfwali.com/](https://pdfwali.com/)  
-📧 **Support:** `support@pdfwali.com` • [About](https://pdfwali.com/about/) • [Privacy Policy](https://pdfwali.com/privacy-policy/)
+📧 **Support:** `support.pdfwali@gmail.com` • [About](https://pdfwali.com/about/) • [Privacy Policy](https://pdfwali.com/privacy-policy/)
